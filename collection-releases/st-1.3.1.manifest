@@ -2,4 +2,4 @@ collection: st-1.3.1-wip
 component: https://git.glasklar.is/system-transparency/core/stboot.git v0.7.2 1af8f2b41d84e8ea0fcc32b56daa9b16854c017a
 component: https://git.glasklar.is/system-transparency/core/stmgr.git v0.7.2 9ad7e496eca2fc4a547d4af547b95eae0df05e79
 component: https://git.glasklar.is/system-transparency/core/stprov.git v0.6.2 edfd9387b03f465344399988838849577cd24eb1
-component: https://git.glasklar.is/system-transparency/project/docs.git v0.6.0 27c0afab20d40ccc6f294331e0a08b92a2dfe273
+component: https://git.glasklar.is/system-transparency/project/docs.git v0.6.1 9edd193196e639b6fc3de73c90b2a5669812c018
