@@ -1,3 +1,6 @@
+**Note:** ST version 1 is end of life starting January 2027.
+The final collection release is st-1.3.1.
+
 # Collection releases of ST
 
 This document describes some of the practicalities of making a
