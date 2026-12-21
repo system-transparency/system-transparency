@@ -92,6 +92,10 @@ if grep >/dev/null '^component: https://git.glasklar.is/system-transparency/core
     echo "Applying workaround for issue https://git.glasklar.is/system-transparency/core/stprov/-/issues/96"
     sed -i 's/stprov version v\[^ \]\*; timestamp/stprov version [^ ]*; timestamp/' "${DIR}"/stprov/integration/qemu.sh
 fi
+if grep >/dev/null '^component: https://git.glasklar.is/system-transparency/core/stprov.git v0.6.2 edfd9387b03f465344399988838849577cd24eb1$' "${DIR}"/manifest ; then
+    echo "Applying workaround for issue https://git.glasklar.is/system-transparency/core/stprov/-/issues/96"
+    sed -i 's/stprov version v\[^ \]\*; timestamp/stprov version [^ ]*; timestamp/' "${DIR}"/stprov/integration/qemu.sh
+fi
 
 env "${ENV[@]}" ./"${DIR}"/stprov/integration/qemu.sh
 env "${ENV[@]}" ./"${DIR}"/stprov/integration/supermicro-x11scl.sh
